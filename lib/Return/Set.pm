@@ -7,7 +7,7 @@ use 5.010;
 use parent 'Exporter';
 
 use Carp qw(croak);
-use Params::Get 0.13;
+use Params::Get 0.16;
 use Params::Validate::Strict 0.37 qw(validate_strict);
 
 our @EXPORT_OK = qw(set_return);
