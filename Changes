@@ -1,6 +1,6 @@
 Revision history for Return-Set
 
-0.06
+0.06	Mon Dec 14 09:56:23 AM EST 2026
 	[ Fixes ]
 	- Require Params::Get 0.18: 0.17 failed to load where IPC::System::Simple
 	    was not installed
